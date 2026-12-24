@@ -4,7 +4,7 @@
 <div align="center">
  <p align="center">
  
-   <a href="#1-Survey-Papers">📝 Papers</a> | <a href="https://www.notion.so/Huanxuan-Liao-s-Blog-6518cf95f0d54858829b042588ff88bb">📚 Notions</a>
+   <a href="#papers">📝 Papers</a> | <a href="https://www.notion.so/Huanxuan-Liao-s-Blog-6518cf95f0d54858829b042588ff88bb">📚 Notions</a>
  
  </p>
 </div>
@@ -13,8 +13,8 @@
 <!-- ![Build](https://img.shields.io/appveyor/build/gruntjs/grunt) -->
 [![LICENSE](https://img.shields.io/github/license/Xnhyacinth/Awesome-Latent-Reasoning)](https://github.com/Xnhyacinth/Awesome-Latent-Reasoning/blob/main/LICENSE)
 ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
-[![commit](https://img.shields.io/github/last-commit/Xnhyacinth/Long_Text_Modeling_Papers?color=blue)](https://github.com/Xnhyacinth/Long_Text_Modeling_Papers/commits/main)
-[![PR](https://img.shields.io/badge/PRs-Welcome-red)](https://github.com/Xnhyacinth/Long_Text_Modeling_Papers/pulls)
+[![commit](https://img.shields.io/github/last-commit/Xnhyacinth/Awesome-Latent-Reasoning?color=blue)](https://github.com/Xnhyacinth/Awesome-Latent-Reasoning/commits/main)
+[![PR](https://img.shields.io/badge/PRs-Welcome-red)](https://github.com/Xnhyacinth/Awesome-Latent-Reasoning/pulls)
 [![GitHub Repo stars](https://img.shields.io/github/stars/Xnhyacinth/Awesome-Latent-Reasoning)](https://github.com/Xnhyacinth/Awesome-Latent-Reasoning)
 <!-- ![license](https://img.shields.io/bower/l/bootstrap?style=plastic) -->
 
