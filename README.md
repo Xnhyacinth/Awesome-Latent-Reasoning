@@ -46,5 +46,7 @@ Thanks for all the great contributors on GitHub!🔥⚡🔥
 
 1. [**LLM Pretraining with Continuous Concepts.**](https://arxiv.org/abs/2502.08524) *Jihoon Tack, Jack Lanchantin, Jane Yu, Andrew Cohen, Ilia Kulikov, Janice Lan, Shibo Hao, Yuandong Tian, Jason Weston, Xian Li.* Arxiv 2025. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/facebookresearch/RAM)](https://github.com/facebookresearch/RAM/tree/main/projects/cocomix)
 
+1. [**PILOT: Planning via Internalized Latent Optimization Trajectories for Large Language Models.**](https://aclanthology.org/2026.acl-long.236/) *Haoyu Zheng, Yun Zhu, Yuqian Yuan, Bo Yuan, Wenqiao Zhang, Siliang Tang, Jun Xiao.* ACL 2026. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![GitHub Repo stars](https://img.shields.io/github/stars/Chihaya-Anon-chan/PILOT)](https://github.com/Chihaya-Anon-chan/PILOT)
+
 ## Acknowledgements
 Please get in touch with me if I miss your names on the list, I will add you back ASAP!
